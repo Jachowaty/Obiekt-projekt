@@ -25,8 +25,14 @@ void main() {
         Avaliability = scanner.nextBoolean();
 
 
-
+    VehicleController Controller = new VehicleController();
     Vehicle vehicle = new Vehicle(Registration,Brand,Model,Year,Mileage,Avaliability);
 
+
+
+    Controller.writeData(vehicle);
+
     vehicle.FindVehicle();
+
+    vehicle = null;
 }
