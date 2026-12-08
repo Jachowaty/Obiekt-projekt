@@ -1,0 +1,12 @@
+WA12345:Audi:A4:42000:85000:true;
+KR67890:BMW:320d:2020:42000:false;
+PO11223:Toyota:Corolla:2015:130000:true;
+GD44556:Volkswagen:Golf:2019:61000:true;
+WR78901:Skoda:Octavia:2017:98000:false;
+LU23456:Ford:Focus:2021:2023:true;
+SZ34567:Audi:Q5:2022:15000:true;
+BI45678:Opel:Astra:2014:155000:false;
+LD56789:Toyota:Yaris:2023:8000:true;
+KA67890:Mazda:CX-5:2020:2023:true;
+:::::;:::1:2:true;
+:::1:1:true;

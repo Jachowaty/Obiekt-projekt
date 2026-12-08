@@ -24,15 +24,14 @@ void main() {
     System.out.println("Dostepnosc");
         Avaliability = scanner.nextBoolean();
 
-
+    VehicleSearch search = new VehicleSearch();
     VehicleController Controller = new VehicleController();
     Vehicle vehicle = new Vehicle(Registration,Brand,Model,Year,Mileage,Avaliability);
 
-
-
+    search.searchData();
     Controller.writeData(vehicle);
 
-    vehicle.FindVehicle();
 
     vehicle = null;
 }
+//TODO ZMIENIC NAZWE PLIKU NA DATA.TXT w dokumentacji oraz w plikach

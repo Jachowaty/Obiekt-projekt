@@ -33,7 +33,7 @@ public class VehicleController {
                             vehicle.Model + ":" +
                             vehicle.Year + ":" +
                             vehicle.Mileage + ":" +
-                            vehicle.Avaliability + ";"
+                            vehicle.Avaliability + ";" + System.lineSeparator()
             );
 
             writer.close();
