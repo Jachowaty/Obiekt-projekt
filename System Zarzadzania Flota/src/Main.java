@@ -34,4 +34,3 @@ void main() {
 
     vehicle = null;
 }
-//TODO ZMIENIC NAZWE PLIKU NA DATA.TXT w dokumentacji oraz w plikach

@@ -1,5 +1,3 @@
-
-
 public class Vehicle {
     String Registration;
     String Brand;

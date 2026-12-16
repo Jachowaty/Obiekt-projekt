@@ -14,7 +14,7 @@ public class VehicleController {
 
             while (scanner.hasNextLine()){
                 line = scanner.nextLine();
-                System.out.printf(line);
+                System.out.printf(line + System.lineSeparator());
             }
         }
         catch (FileNotFoundException e){

@@ -5,22 +5,18 @@ import java.util.regex.Pattern;
 
 public class VehicleSearch {
 
-    public void searchData() {
+    public void searchForSpecificCarModule(int column, String value){
         File file = new File("dane.txt");
-        Scanner contentName = new Scanner(System.in);
-
-        System.out.println("Enter the content you are looking for (registration, brand, model, year, mileage, availability), click enter to show all vehicles");
-        String search = contentName.nextLine();
-
-        Pattern pattern = Pattern.compile(Pattern.quote(search), Pattern.CASE_INSENSITIVE);
-
         boolean found = false;
+
+        Pattern pattern = Pattern.compile(Pattern.quote(value), Pattern.CASE_INSENSITIVE);
 
         try (Scanner scanner = new Scanner(file)) {
             while (scanner.hasNextLine()) {
                 String line = scanner.nextLine();
+                String[] parts = line.replace(";", "").split(":", -1);
 
-                if (pattern.matcher(line).find()) {
+                if (column == -1 || (column < parts.length && pattern.matcher(parts[column].trim()).matches())) {
                     System.out.println("Found: " + line);
                     found = true;
                 }
@@ -32,6 +28,41 @@ public class VehicleSearch {
         if (!found) {
             System.out.println("Nothing found");
         }
+    }
+
+    public void searchData() {
+
+        Scanner contentName = new Scanner(System.in);
+        System.out.println("Enter the content you are looking for (registration, brand, model, year, mileage, availability), click enter to show all vehicles");
+        String search = contentName.nextLine().trim().toLowerCase();
+
+        int column;
+        switch (search){
+            case "" : column = -1;
+                break;
+            case "registration" : column  = 0;
+                break;
+            case "brand" : column = 1;
+                break;
+            case "model" : column = 2;
+                break;
+            case "year" : column = 3;
+                break;
+            case "mileage" : column = 4;
+                break;
+            case "availability" : column = 5;
+                break;
+            default:
+                System.out.println("Unknown field: " + search);
+                return;
+        }
+
+        String value = "";
+        if(column != -1){
+            System.out.println("Enter " + search + ":");
+            value = contentName.nextLine().trim();
+        }
+        searchForSpecificCarModule(column, value);
     }
 }
 

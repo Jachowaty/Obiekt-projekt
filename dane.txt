@@ -10,3 +10,4 @@ LD56789:Toyota:Yaris:2023:8000:true;
 KA67890:Mazda:CX-5:2020:2023:true;
 :::::;:::1:2:true;
 :::1:1:true;
+WA 091X:Audi:R8:2011:20000:true;
