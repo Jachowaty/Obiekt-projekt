@@ -11,17 +11,17 @@ void main() {
     int Mileage;
     boolean Avaliability;
 
-    System.out.println("Rejestracja");
+    System.out.println("Registration");
         Registration = scanner.nextLine();
-    System.out.println("Marka");
+    System.out.println("Brand");
         Brand = scanner.nextLine();
     System.out.println("Model");
         Model = scanner.nextLine();
-    System.out.println("Rok");
+    System.out.println("Year");
         Year = scanner.nextInt();
-    System.out.println("Licznik");
+    System.out.println("Mileage");
         Mileage = scanner.nextInt();
-    System.out.println("Dostepnosc");
+    System.out.println("Availability");
         Avaliability = scanner.nextBoolean();
 
     VehicleSearch search = new VehicleSearch();
